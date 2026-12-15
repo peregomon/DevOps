@@ -1,5 +1,5 @@
 ---
-ansible_host: 192.168.31.104
+ansible_host: 127.0.0.1
 ansible_port: 22
 ansible_user: devops
 ansible_python_interpreter: /usr/bin/python3
