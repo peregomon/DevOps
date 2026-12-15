@@ -3,7 +3,7 @@ services:
     build: ../backend
     image: devops-backend
     volumes:
-      - ../data:/app/data
+      - ./data:/app/data
     networks:
       - app-network
     restart: unless-stopped

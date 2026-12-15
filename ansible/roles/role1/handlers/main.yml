@@ -1,0 +1,6 @@
+---
+- name: Включить docker в автозагрузку
+  ansible.builtin.service:
+    name: docker
+    state: started
+    enabled: true
